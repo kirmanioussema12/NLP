@@ -1,28 +1,55 @@
-Ce notebook présente une introduction au traitement du langage naturel à l'aide de la bibliothèque NLTK, avec un accent particulier sur la tokenisation et l'étiquetage des parties du discours (POS tagging). Il est conçu pour permettre aux utilisateurs de comprendre les bases de l'analyse de texte et de l'annotation linguistique.
+# 🧠 Natural Language Processing with NLTK
 
-Technologies Utilisées
-Python : Langage de programmation principal.
-NLTK (Natural Language Toolkit) : Bibliothèque dédiée au traitement automatique du langage naturel.
-Punkt Tokenizer : Utilisé pour la tokenisation des phrases et des mots.
-Brown Corpus : Un large corpus de textes anglais utilisé pour entraîner et tester les modèles de traitement du langage.
-Phases du Projet
-Phase 1 : Importation des Bibliothèques
+This notebook provides an introduction to **Natural Language Processing (NLP)** using the **NLTK library**, with a special focus on **tokenization** and **part-of-speech (POS) tagging**. It is designed to help users understand the basics of text analysis and linguistic annotation.
 
-Importation de nltk et des composants nécessaires pour la tokenisation et le POS tagging.
-Téléchargement du modèle de tokenisation punkt utilisé par NLTK pour diviser le texte en phrases et en mots.
-Phase 2 : Tokenisation
+---
 
-Application de la fonction word_tokenize() pour diviser une phrase exemple en mots individuels.
-Tokenisation d'une phrase simple : "ali goes to school".
-Cette étape permet de transformer une chaîne de texte brut en une liste de mots, essentielle pour les étapes suivantes du traitement linguistique.
-Phase 3 : Étiquetage des Parties du Discours (POS Tagging)
+## 🛠️ Technologies Used
 
-Téléchargement du modèle d'étiquetage averaged_perceptron_tagger pour l'annotation des parties du discours.
-Utilisation de la fonction pos_tag() pour associer chaque mot de la phrase à sa catégorie grammaticale (nom, verbe, adjectif, etc.).
-Résultat attendu : chaque mot de la phrase est annoté avec une étiquette indiquant sa fonction grammaticale.
-Phase 4 : Utilisation du Corpus Brown
+- 🐍 **Python**: Main programming language  
+- 📚 **NLTK (Natural Language Toolkit)**: Python library for NLP  
+- ✂️ **Punkt Tokenizer**: Used for sentence and word tokenization  
+- 📖 **Brown Corpus**: A large English-language corpus used for training and testing NLP models  
 
-Téléchargement du corpus Brown, un large corpus de textes anglais catégorisés selon différents types de discours.
-Le corpus Brown est utilisé dans de nombreux projets linguistiques pour entraîner et évaluer des modèles de langage.
-Résultats et Conclusion
-Ce notebook fournit une démonstration de base des concepts de traitement du langage naturel, tels que la tokenisation et l'étiquetage des parties du discours à l'aide de NLTK. Il constitue une première étape essentielle pour quiconque s'intéresse au NLP et à l'annotation linguistique automatisée, en utilisant des corpus préexistants comme Brown pour analyser les textes.
+---
+
+## 🔄 Project Phases
+
+### 📥 Phase 1: Importing Libraries
+
+- Import the `nltk` library and necessary components for tokenization and POS tagging  
+- Download the **Punkt tokenizer model** required to split text into sentences and words  
+
+### 🧩 Phase 2: Tokenization
+
+- Use `word_tokenize()` to split an example sentence into individual words  
+- Tokenized example: `"ali goes to school"` → `["ali", "goes", "to", "school"]`  
+- This step converts raw text into a list of tokens, which is essential for further text processing  
+
+### 🏷️ Phase 3: Part-of-Speech Tagging (POS Tagging)
+
+- Download the **averaged_perceptron_tagger** model used for POS tagging  
+- Use `pos_tag()` to assign grammatical categories (e.g., noun, verb, adjective) to each token  
+- Expected output: each word in the sentence is labeled with a POS tag  
+
+### 📚 Phase 4: Using the Brown Corpus
+
+- Download the **Brown Corpus**, a well-known collection of English texts categorized by genre  
+- This corpus is widely used for training and evaluating NLP models  
+- Explore its contents and structure to understand how real-world linguistic data is organized  
+
+---
+
+## ✅ Results & Conclusion
+
+This notebook demonstrates basic concepts of NLP such as **tokenization** and **POS tagging** using the NLTK library.  
+It serves as an essential first step for anyone interested in **natural language analysis** and **automated linguistic annotation**, utilizing existing corpora like the Brown Corpus to explore and process text.
+
+---
+
+## ✍️ Author
+
+- **Kirmani Oussema**  
+- [GitHub Profile](https://github.com/kirmanioussema12)
+
+---
